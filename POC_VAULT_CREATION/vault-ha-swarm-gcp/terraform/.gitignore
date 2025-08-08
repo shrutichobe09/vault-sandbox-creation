@@ -1,0 +1,11 @@
+# -----------------------------
+# Terraform specific
+# -----------------------------
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.backup
+crash.log
+.terraform/
+.terraform.lock.hcl
+
